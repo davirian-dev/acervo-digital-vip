@@ -1,4 +1,4 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="pt-BR" class="dark">
 <head>
   <!-- Google tag (gtag.js) - carregamento leve (idle/interacao) -->
@@ -313,6 +313,35 @@
       transform: translateX(100%);
     }
   </style>
+<style id="trio-vip-theme">
+/* Tema premium dourado fixo (prévia aprovada por Davi em 16/12/2026).
+   Catálogo, busca, modal Pix, painel e demais funções intactos. */
+body{background:radial-gradient(70vw 50vw at 50% -10%,rgba(212,175,55,.22),transparent 60%),#0a0906!important;color:#f5eeda}
+[class*="text-emerald-"],[class*="text-teal-"]{color:#d4af37!important}
+[class*="border-emerald-"],[class*="border-teal-"]{border-color:rgba(212,175,55,.4)!important}
+[class*="bg-emerald-500/"],[class*="bg-emerald-400/"],[class*="bg-teal-400/"]{background-color:rgba(212,175,55,.12)!important}
+[class*="from-emerald-"],[class*="from-teal-"]{--tw-gradient-from:#d4af37 var(--tw-gradient-from-position)!important;--tw-gradient-to:rgb(212 175 55/0) var(--tw-gradient-to-position)!important;--tw-gradient-stops:var(--tw-gradient-from),var(--tw-gradient-to)!important}
+[class*="to-teal-"],[class*="to-emerald-"]{--tw-gradient-to:#b8912a var(--tw-gradient-to-position)!important}
+[class*="shadow-emerald-"]{--tw-shadow-color:rgba(212,175,55,.25)!important}
+.trio-hero{font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;--acc:#d4af37;--onacc:#1a1405;--card:rgba(255,215,120,.06);--line:rgba(212,175,55,.25);text-align:center;padding:56px 20px 40px;margin-bottom:56px;border:1px solid var(--line);border-radius:28px;background:radial-gradient(60vw 40vw at 50% -10%,rgba(212,175,55,.18),transparent 60%),rgba(255,215,120,.03)}
+.trio-hero .eyebrow{letter-spacing:.22em;font-size:12px;font-weight:900;text-transform:uppercase;opacity:.75}
+.trio-hero h1{font-family:Georgia,serif;font-weight:500;font-size:clamp(42px,9vw,84px);line-height:.98;letter-spacing:-.03em;margin:16px 0;color:#f5eeda}
+.trio-hero h1 em{font-style:normal;color:var(--acc)}
+.trio-hero .sub{font-size:18px;line-height:1.55;opacity:.85;max-width:640px;margin:auto}
+.trio-hero .cta{display:inline-block;margin-top:26px;padding:16px 30px;border-radius:999px;background:var(--acc);color:var(--onacc);font-weight:900;border:0;cursor:pointer;font-size:16px;transition:transform .2s}.trio-hero .cta:active{transform:scale(.96)}
+.trio-hero a{text-decoration:none}.trio-hero .ghost{display:inline-block;margin:26px 0 0 8px;padding:15px 24px;border-radius:999px;border:1px solid currentColor;font-weight:800;opacity:.9;color:#f5eeda}
+.trio-hero .nums{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin:34px 0 0}
+.trio-hero .num{padding:16px 20px;border-radius:20px;background:var(--card);border:1px solid var(--line);min-width:130px}
+.trio-hero .num b{font-size:28px;display:block;color:var(--acc)}.trio-hero .num span{font-size:13px;opacity:.75}
+.trio-hero h2{font-size:clamp(28px,5vw,42px);letter-spacing:-.02em;margin:44px 0 18px;text-align:left;color:#f5eeda}
+.trio-hero .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:14px;text-align:left}
+.trio-hero .card{padding:24px;border-radius:24px;background:var(--card);border:1px solid var(--line);display:block;color:#f5eeda}
+.trio-hero .card .ico{font-size:30px}.trio-hero .card h3{margin:12px 0 8px;font-size:19px}.trio-hero .card p{line-height:1.55;opacity:.82}
+.trio-hero .plan{padding:28px;border-radius:28px;background:var(--card);border:2px solid var(--acc);box-shadow:0 20px 60px -20px var(--acc);display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;align-items:center;text-align:left}
+.trio-hero .price{font-size:40px;font-weight:900;color:var(--acc)}
+.trio-hero .badge{display:inline-block;padding:5px 12px;border-radius:999px;background:var(--acc);color:var(--onacc);font-size:12px;font-weight:900}
+@media(prefers-reduced-motion:reduce){.trio-hero *{transition:none!important}}
+</style>
 </head>
 <body class="relative min-h-screen flex flex-col justify-between selection:bg-emerald-500 selection:text-black overflow-x-hidden bg-grain-overlay">
   <div class="profitize-aurora" aria-hidden="true">
@@ -390,83 +419,23 @@
   <main class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-6 pb-20">
 
 
-    <!-- HERO SECTION -->
-    <section class="glass-panel rounded-3xl p-6 sm:p-10 mb-16 border border-white/10 relative overflow-hidden shadow-2xl">
-      <!-- Vídeo de fundo leve (oculto no mobile para poupar bateria e dados) -->
-      <video autoplay muted loop playsinline webkit-playsinline class="hidden md:block absolute inset-0 w-full h-full object-cover opacity-15 pointer-events-none" preload="metadata">
-        <source src="/assets/videos/hero_background.mp4" type="video/mp4">
-      </video>
-      <div class="absolute inset-0 bg-gradient-to-r from-[#06070a]/95 via-[#06070a]/85 to-transparent pointer-events-none"></div>
-
-      <div class="relative z-10 grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
-        <!-- Coluna Esquerda: Texto e Oferta -->
-        <div class="lg:col-span-7 space-y-6">
-          <div class="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-emerald-500/10 border border-emerald-500/30 text-emerald-400 text-xs font-bold uppercase tracking-wider">
-            <span class="w-2 h-2 rounded-full bg-emerald-400"></span>
-            Acesso Vitalício & Imediato no Telegram
-          </div>
-
-          <h1 class="text-3xl sm:text-5xl lg:text-6xl font-black text-white tracking-tight leading-[1.1]">
-            Todos os Cursos, Ferramentas e Drives que Você Precisa em um <span class="text-transparent bg-clip-text bg-gradient-to-r from-emerald-400 to-teal-300">Só Lugar.</span>
-          </h1>
-
-          <p class="text-sm sm:text-base text-zinc-300 max-w-xl leading-relaxed">
-            Esqueça mensalidades caras e links quebrados. Receba acesso vitalício ao nosso ecossistema organizado em <strong>68 tópicos no Telegram</strong> com mais de 2.000 treinamentos, ferramentas de IA, robôs prontos, automações e drives massivos.
-          </p>
-
-          <!-- Preço de Oferta e CTAs -->
-          <div class="p-5 rounded-2xl bg-black/60 border border-emerald-500/30 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
-            <div>
-              <div class="flex items-center gap-2">
-                <span class="text-xs text-zinc-500 line-through">De R$ 19,90</span>
-                <span class="text-[10px] font-black uppercase px-2 py-0.5 rounded bg-emerald-500/20 text-emerald-400 border border-emerald-500/30">Taxa Única Simbólica</span>
-              </div>
-              <div class="text-3xl sm:text-4xl font-black text-emerald-400 font-mono mt-0.5">
-                R$ 9,90
-              </div>
-              <span class="text-[11px] text-zinc-400">Pague uma vez • Sem mensalidade • Acesso vitalício</span>
-            </div>
-
-            <div class="flex flex-col sm:flex-row gap-2.5 w-full sm:w-auto">
-              <button onclick="abrirModalPix()" data-track="cta_hero_comprar" class="w-full sm:w-auto px-6 py-3.5 rounded-xl font-black text-xs uppercase tracking-wider bg-gradient-to-r from-emerald-500 to-teal-400 hover:from-emerald-400 hover:to-teal-300 text-black shadow-lg shadow-emerald-500/25 hover:scale-105 active:scale-95 transition-all text-center">
-                Destravar Acesso Agora ➜
-              </button>
-              <a href="#catalogo" data-track="cta_hero_catalogo" class="w-full sm:w-auto px-4 py-3.5 rounded-xl font-bold text-xs uppercase tracking-wider bg-white/5 hover:bg-white/10 text-zinc-300 hover:text-white border border-white/10 text-center transition-all">
-                Ver Catálogo
-              </a>
-            </div>
-          </div>
-
-          <!-- Micro-provas de Credibilidade -->
-          <div class="flex items-center gap-6 pt-1 text-xs text-zinc-400">
-            <div class="flex items-center gap-1.5">
-              <span class="text-emerald-400">✓</span> Liberação Imediata
-            </div>
-            <div class="flex items-center gap-1.5">
-              <span class="text-emerald-400">✓</span> Garantia Blindada 7 Dias
-            </div>
-            <div class="flex items-center gap-1.5">
-              <span class="text-emerald-400">✓</span> Atualizações Semanais
-            </div>
-          </div>
-        </div>
-
-        <!-- Coluna Direita: Mockup 3D Realista -->
-        <div class="lg:col-span-5 relative flex justify-center">
-          <div class="relative w-full max-w-md aspect-square rounded-3xl overflow-hidden border border-emerald-500/30 shadow-2xl shadow-emerald-950/40 bg-black/60 p-2">
-            <img src="/assets/acervo_vip_hero_mockup.webp" alt="Acervo Digital VIP Mockup 3D" onerror="this.src='/assets/ia_geradas/acervo_vip_hero_mockup.webp'" loading="eager" decoding="async" class="w-full h-full object-cover rounded-2xl hover:scale-105 transition-transform duration-700">
-            <div class="absolute bottom-4 inset-x-4 p-3 rounded-xl bg-black/80 backdrop-blur-md border border-white/10 flex items-center justify-between">
-              <div>
-                <div class="text-[10px] text-zinc-400 uppercase font-semibold">Ecossistema Completo</div>
-                <div class="text-xs font-bold text-white">Mais de 68 Tópicos no Telegram</div>
-              </div>
-              <span class="px-2 py-1 rounded bg-emerald-500/20 text-emerald-400 font-bold text-[10px] border border-emerald-500/30">
-                100% ONLINE
-              </span>
-            </div>
-          </div>
-        </div>
+    <!-- HERO: prévia premium dourada aprovada em 16/12/2026 (tema fixo, sem seletor) -->
+    <section class="trio-hero">
+      <p class="eyebrow">Área de membros · Telegram</p>
+      <h1>ACERVO<br><em>DIGITAL VIP</em></h1>
+      <p class="sub">Todos os cursos, ferramentas e drives que você precisa em um só lugar. Acesso vitalício e imediato, sem mensalidade.</p>
+      <button class="cta" onclick="abrirModalPix()" data-track="cta_hero_comprar">Acessar por R$ 9,90</button><a class="ghost" href="https://t.me/AcervoDigitalVIP_bot" target="_blank" rel="noopener noreferrer">Falar com o bot</a><a class="ghost" href="#catalogo">Ver catálogo</a>
+      <div class="nums"><div class="num"><b>68</b><span>tópicos organizados</span></div><div class="num"><b>+2.000</b><span>treinamentos</span></div><div class="num"><b>7 dias</b><span>de garantia</span></div><div class="num"><b>Pix</b><span>liberação imediata</span></div></div>
+      <h2>O que tem dentro</h2>
+      <div class="grid">
+        <a class="card" href="#catalogo"><div class="ico">🤖</div><h3>IA &amp; Automação</h3><p>Robôs prontos, fluxos e ferramentas de IA para aplicar no seu negócio.</p></a>
+        <a class="card" href="#catalogo"><div class="ico">📈</div><h3>Tráfego &amp; Vendas</h3><p>Anúncios, funis e estratégias de venda dos nomes mais pedidos.</p></a>
+        <a class="card" href="#catalogo"><div class="ico">🛒</div><h3>E-commerce &amp; Dev</h3><p>Loja, programação, design e gestão em trilhas diretas ao ponto.</p></a>
+        <a class="card" href="#catalogo"><div class="ico">🎬</div><h3>Criadores &amp; Beleza</h3><p>YouTube, concursos, idiomas e formações práticas.</p></a>
       </div>
+      <h2>Um pagamento. Acesso pra sempre.</h2>
+      <div class="plan"><div><span class="badge">TAXA ÚNICA</span><h3 style="margin-top:10px;font-size:20px">Acesso Vitalício</h3><p style="opacity:.8;margin-top:6px">68 tópicos · atualizações semanais · comunidade privada</p></div>
+      <div><s style="opacity:.55">R$ 19,90</s><div class="price">R$ 9,90</div><button class="cta" style="margin-top:8px" onclick="abrirModalPix()" data-track="cta_plano_comprar">Destravar acesso</button></div></div>
     </section>
 
     <!-- 3 BENEFÍCIOS ACIMA DA DOBRA -->
